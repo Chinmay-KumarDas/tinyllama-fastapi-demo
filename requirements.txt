@@ -3,3 +3,6 @@ uvicorn[standard]
 requests
 pydantic
 python-dotenv
+aiofiles
+python-multipart
+
